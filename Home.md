@@ -10,7 +10,7 @@ The application takes a source input (file or directory) and a destination direc
 
 2. Install a JDK or JRE or ensure that one or the other is installed
 
-3. Download master branch as a zip: https://github.com/Ninjaneer324/PDFSorter
+3. Download master branch as a zip: https://github.com/Ninjaneer324/PDFSorter and extract all files
 
 4. Run the exe named PDFSorter
 
