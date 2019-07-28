@@ -12,7 +12,7 @@ The application takes a source input (file or directory) and a destination direc
 
 3. Download master branch as a zip: https://github.com/Ninjaneer324/PDFSorter and extract all files
 
-4. Run the exe named PDFSorter
+4. Run the exe named PDFSorter in the store folder
 
 5. Browse or type source file or directory
 
