@@ -8,7 +8,7 @@ The application takes a source input (file or directory) and a destination direc
 ## Installation and Usage Instructions
 1. Install Tesseract: https://github.com/tesseract-ocr/tesseract/wiki
 
-2. Install a JDK or JRE or ensure that one or the other is installed
+2. Install a JDK or JRE or ensure that one or the other is installed (version 1.4.0 or later): https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 
 3. Download master branch as a zip: https://github.com/Ninjaneer324/PDFSorter and extract all files
 
